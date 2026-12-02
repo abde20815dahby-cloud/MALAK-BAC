@@ -1,0 +1,119 @@
+/* Ultra-Dense Compact 2-Column PNG Sheet Style (Maximum content per PNG, zero wasted whitespace) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  width: 1400px;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  padding: 14px;
+  line-height: 1.42;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sheet {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.top-bar {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 10px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #f59e0b;
+}
+
+.top-bar h1 { font-size: 17px; font-weight: 800; }
+.top-bar .tag {
+  background: #f59e0b;
+  color: #0f172a;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+/* Dense 2-column exam sheet layout */
+.cols-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 12px 14px;
+  align-items: start;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exo-card {
+  border: 1.2px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.exo-head {
+  background: #1e293b;
+  color: #ffffff;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 800;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.q-item {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.q-item:last-child { border-bottom: none; }
+
+.q-lbl {
+  font-weight: 800;
+  color: #1d4ed8;
+  margin-right: 4px;
+}
+
+.boxed-res {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 3px 9px;
+  background: #eff6ff;
+  border: 1.3px solid #2563eb;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+table.vt-compact {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  margin-top: 6px;
+  font-size: 13.5px;
+  border: 1.5px solid #0f172a;
+}
+
+table.vt-compact td, table.vt-compact th {
+  border: 1px solid #475569;
+  padding: 4px 6px;
+}
+
+.katex, .katex-display, .katex-html {
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+}
+.katex { font-size: 1.02em; }
+.katex-display { margin: 4px 0 !important; text-align: left !important; }
